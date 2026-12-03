@@ -47,37 +47,27 @@ const tanuja = {
 
 <br/>
 
+## 🚀 &nbsp;Featured Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**TruthPay**](https://github.com/tanujapremalatha/truthpay) | UPI transaction ID & UTR verifier with a cloud registry that catches fake or reused payment screenshots at the counter | ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) |
+| [**ResumeCraft**](https://github.com/tanujapremalatha/Resumecraft) | Online resume builder for students and freshers with real-time preview and customizable templates | ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) |
+| [**Smart Library**](https://github.com/tanujapremalatha/smart-library) | Searches books in a dataset and recommends alternatives when a book isn't available | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**Study Planner**](https://github.com/tanujapremalatha/study-planner-app-) | Helps students track their study tasks | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+
+<br/>
+
 ## 📊 &nbsp;GitHub Analytics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=tanujapremalatha&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=7b2ff7&text_color=c9d1d9&count_private=true" alt="stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanujapremalatha&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&text_color=c9d1d9" alt="top langs" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com?user=tanujapremalatha&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=7B2FF7&currStreakLabel=00F5D4" alt="streak" />
 
-</div>
+<br/><br/>
 
-<br/>
-
-## 🚀 &nbsp;Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/tanujapremalatha/truthpay">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=tanujapremalatha&repo=truthpay&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=7b2ff7" />
-</a>
-<a href="https://github.com/tanujapremalatha/Resumecraft">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=tanujapremalatha&repo=Resumecraft&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=7b2ff7" />
-</a>
-<a href="https://github.com/tanujapremalatha/smart-library">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=tanujapremalatha&repo=smart-library&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=7b2ff7" />
-</a>
-<a href="https://github.com/tanujapremalatha/study-planner-app-">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=tanujapremalatha&repo=study-planner-app-&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=7b2ff7" />
-</a>
+<!-- Generated automatically by the Metrics GitHub Action (metrics.yml). Appears after the first successful run. -->
+<img src="./github-metrics.svg" alt="GitHub metrics" />
 
 </div>
 
@@ -101,26 +91,6 @@ flowchart LR
 
 <br/>
 
-## 📈 &nbsp;Contribution Graph
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tanujapremalatha&bg_color=0d1117&color=00f5d4&line=7b2ff7&point=ffffff&area=true&area_color=7b2ff7&hide_border=true" alt="activity graph" />
-
-</div>
-
-<br/>
-
-## 🏆 &nbsp;Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=tanujapremalatha&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="trophies" />
-
-</div>
-
-<br/>
-
 ## 🤝 &nbsp;Let's Connect
 
 <div align="center">
@@ -128,10 +98,6 @@ flowchart LR
 <a href="https://www.linkedin.com/in/tanuja-s-49a29240b/"><img src="https://img.shields.io/badge/LinkedIn-Tanuja%20S-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://www.kaggle.com/tanujapremalatha"><img src="https://img.shields.io/badge/Kaggle-tanujapremalatha-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
 <a href="https://github.com/tanujapremalatha?tab=repositories"><img src="https://img.shields.io/badge/All%20Repos-Explore-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-<br/><br/>
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=false" alt="quote" />
 
 </div>
 
